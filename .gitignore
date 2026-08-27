@@ -1,0 +1,31 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ===== 虚拟环境（体积大且平台相关） =====
+.venv/
+venv/
+env/
+ENV/
+
+# ===== 运行时生成的隐私内容 =====
+# 日志含坐标、时间戳、绝对路径
+logs/
+# 失败现场含整张屏幕截图
+screenshots/
+# 用户真实的 WorkBuddy 配置（含 exe 路径）
+config.json
+
+# ===== 编辑器 / IDE =====
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ===== 项目内部记忆 =====
+.workbuddy/

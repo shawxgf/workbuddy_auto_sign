@@ -1,0 +1,31 @@
+{
+  "workbuddy_exe": "C:\\Program Files\\WorkBuddy\\WorkBuddy.exe",
+  "window_keyword": "WorkBuddy",
+
+  "confidence": 0.85,
+  "use_grayscale": true,
+
+  "app_start_wait": 15,
+  "window_timeout": 30,
+  "click_timeout": 30,
+  "check_timeout": 5,
+  "verify_timeout": 10,
+  "step_interval": 0.8,
+  "after_click_wait": 2.0,
+
+  "silent_mode": true,
+  "minimize_at_end": true,
+  "screenshot_on_failure": true,
+
+  "avatar_template": "1_avatar.png",
+  "avatar_desc": "头像入口",
+
+  "station_template": "2_buddylogo.png",
+  "station_desc": "Buddy 加油站",
+
+  "sign_template": "3_sign.png",
+  "sign_desc": "立即领取",
+
+  "checked_template": "4_checked.png",
+  "checked_desc": "已签到标记"
+}
