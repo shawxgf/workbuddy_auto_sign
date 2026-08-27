@@ -240,18 +240,7 @@ A：`logs/signin_YYYYMMDD.log`；或 `install_task.bat log` 直接打开目录�
 
 ---
 
-## 九、隐私与安全提示
-
-本仓库为便于协作已尽量脱敏，但使用时请注意：
-
-- **`config.json` 含本机绝对路径**，已被 `.gitignore` 排除，**不要提交**。
-- **`logs/` 含屏幕坐标、精确时间戳；`screenshots/` 含整屏截图（可能泄露私人对话）**，均已排除，**不要提交**。
-- 仓库自带的 `1_avatar.png` 含原作者头像信息，公开发布前建议替换为你自己的或不包含个人信息的截图。
-- 推送前务必执行 `git status` 逐一核对，确认无上述文件被纳入版本库。
-
----
-
-## 十、卸载
+## 九、卸载
 
 ```bash
 install_task.bat uninstall   # 删除计划任务
